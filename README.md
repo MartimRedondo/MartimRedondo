@@ -2,12 +2,6 @@
 
 📍 Braga, Portugal
 
-🎓 Licenciado em Engenharia Informática. Atualmente a frequentar o Mestrado em Engenharia Informática na [Universidade do Minho](https://www.uminho.pt), com especialização em Criptografia e Segurança de Sistemas Informáticos.
-
-🔬 A desenvolver a tese de mestrado sobre avaliação dinâmica de superfícies de ataque baseadas em análise de código web.
-
-💡 Fun fact: Escolhi Computação Gráfica no mestrado como escape criativo — mas a segurança é o que realmente gosto.
-
 ## Contactos (Socials)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/martim-redondo-159bb2279) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:redondomartim@gmail.com) 
 
